@@ -1,0 +1,32 @@
+/* =========================================================
+   Lobby hero (home page only) – preview, not published.
+   Overrides kg-atrium.css for .kg-home.kg-lobby.
+   Image: AI-generated lobby with brass scales (Canva), 2560x1440.
+   ========================================================= */
+
+/* desktop: text on the right over a deep shade; the brass scales stay lit on the left */
+.kg-home.kg-lobby .kg-bg img{object-position:30% 50%}
+.kg-home.kg-lobby .kg-shade{
+  background:
+    linear-gradient(270deg,rgba(8,8,8,.93) 0%,rgba(8,8,8,.86) 36%,rgba(8,8,8,.48) 58%,rgba(8,8,8,.12) 80%,rgba(8,8,8,.04) 100%),
+    linear-gradient(0deg,rgba(8,8,8,.70),transparent 30%),
+    linear-gradient(180deg,rgba(8,8,8,.55),transparent 22%);
+}
+/* warm the bright marble slightly so it reads as evening light, not daylight */
+.kg-home.kg-lobby .kg-bg img{filter:saturate(1.05) brightness(.92) sepia(.08)}
+
+/* mobile: scales in the upper half, name and button at the bottom */
+@media (max-width:767px){
+  /* the practice-area links sit just below the first screen, so the scales stay clear above the name */
+  .kg-home.kg-lobby{align-content:end;padding:110px 22px 40px;min-height:calc(100svh + 120px)}
+  .kg-home.kg-lobby .kg-areas{margin-top:56px}
+  .kg-home.kg-lobby .kg-bg img{object-position:50% 18%}
+  .kg-home.kg-lobby .kg-shade{
+    background:linear-gradient(180deg,rgba(8,8,8,.62) 0%,rgba(8,8,8,.08) 16%,rgba(8,8,8,.06) 38%,rgba(8,8,8,.70) 56%,rgba(8,8,8,.93) 72%,rgba(8,8,8,.97) 100%);
+  }
+  .kg-home.kg-lobby .kg-h1 .n{font-size:40px;text-shadow:0 2px 18px rgba(0,0,0,.7)}
+}
+/* שורת תחומי העיסוק בפתיח (במקום הסיסמה, שמופיעה בהמשך העמוד) */
+.kg-home.kg-lobby .kg-sub{font-size:clamp(21px,1.9vw,28px);color:#F4EFE4;font-weight:500;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.kg-home.kg-lobby .kg-sub2{display:block;margin-top:8px;font-size:.72em;color:#E3CB8F;letter-spacing:.02em}
+@media (max-width:767px){.kg-home.kg-lobby .kg-sub{font-size:20px}.kg-home.kg-lobby .kg-sub2{font-size:15px}}
