@@ -62,7 +62,7 @@
     /* בנייד ההודעה בראש המסך, כדי שכפתורי הוואטסאפ והנגישות שבתחתית יישארו זמינים */
     '@media (max-width:1100px){#kg-cookie-banner{top:12px;bottom:auto}}' +
     '@media (max-width:767px){#kg-cookie-banner{font-size:14px;padding:14px}}' +
-    '.kg-cookie-settings{color:inherit;text-decoration:underline;cursor:pointer;background:none;border:0;padding:0;font:inherit}';
+    'button.kg-cookie-settings,button.kg-cookie-settings:hover,button.kg-cookie-settings:focus{color:inherit!important;text-decoration:underline;cursor:pointer;background:none!important;border:0!important;padding:0!important;font:inherit}';
 
   function addStyle() {
     if (document.getElementById('kg-cookie-style')) return;
