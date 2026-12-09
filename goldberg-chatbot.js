@@ -21,7 +21,7 @@
     // כמה שניות אחרי טעינת הדף לפתוח בועת "היי, אפשר לעזור?" (0 = לא לפתוח)
     teaserDelaySeconds: 8,
     privacyUrl: "/מדיניות-פרטיות/", // קישור למדיניות הפרטיות באתר, אם יש
-    colors: { primary: "#0B0A09", accent: "#C9A961", bg: "#ffffff", soft: "#FBF8F2" }
+    colors: { primary: "#202629", accent: "#D0BB91", bg: "#ffffff", soft: "#FAF8F4" }
   };
 
   // תחומים ושאלת המשך לכל תחום
@@ -80,6 +80,7 @@
     ".panel{position:fixed;bottom:92px;right:20px;width:360px;max-width:calc(100vw - 24px);height:540px;max-height:calc(100vh - 120px);",
     "background:" + c.bg + ";border-radius:18px;box-shadow:0 12px 40px rgba(0,0,0,.25);display:flex;flex-direction:column;overflow:hidden;direction:rtl;z-index:2147483001;animation:pop .25s ease}",
     "@media (max-width:480px){.panel{left:0;right:0;bottom:0;width:100vw;max-width:100vw;height:100%;max-height:100%;border-radius:0}.launcher{bottom:16px;right:16px}}",
+    "@media (max-width:767px){.launcher{bottom:var(--kg-chat-bottom,16px)}.teaser{bottom:calc(var(--kg-chat-bottom,16px) + 72px)}}",
     "@keyframes pop{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}",
     ".head{background:" + c.primary + ";color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px}",
     ".avatar{width:40px;height:40px;border-radius:50%;background:" + c.accent + ";display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;color:" + c.primary + "}",
